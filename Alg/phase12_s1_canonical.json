@@ -1,0 +1,115 @@
+{
+  "method": "StratifiedGroupKFold 5-fold, 10 fold-seeds, TF-IDF max_features 8000 1-2 grams sublinear, encounter_type, n = 900 train records, 450 scenarios; seed SD is the sample standard deviation (ddof=1) across the 10 seed means; within-seed CV std is the population standard deviation (ddof=0)",
+  "seeds": [
+    42,
+    7,
+    123,
+    0,
+    2026,
+    999,
+    1,
+    2,
+    3,
+    4
+  ],
+  "rows": [
+    {
+      "LogisticRegression": 0.5189,
+      "LinearSVC": 0.5267,
+      "ComplementNB": 0.5211,
+      "MultinomialNB": 0.4444,
+      "seed": 42,
+      "winner": "LinearSVC"
+    },
+    {
+      "LogisticRegression": 0.5356,
+      "LinearSVC": 0.5333,
+      "ComplementNB": 0.5111,
+      "MultinomialNB": 0.47,
+      "seed": 7,
+      "winner": "LogisticRegression"
+    },
+    {
+      "LogisticRegression": 0.5411,
+      "LinearSVC": 0.5344,
+      "ComplementNB": 0.52,
+      "MultinomialNB": 0.4589,
+      "seed": 123,
+      "winner": "LogisticRegression"
+    },
+    {
+      "LogisticRegression": 0.5544,
+      "LinearSVC": 0.5378,
+      "ComplementNB": 0.5389,
+      "MultinomialNB": 0.4567,
+      "seed": 0,
+      "winner": "LogisticRegression"
+    },
+    {
+      "LogisticRegression": 0.5454,
+      "LinearSVC": 0.532,
+      "ComplementNB": 0.5476,
+      "MultinomialNB": 0.4499,
+      "seed": 2026,
+      "winner": "ComplementNB"
+    },
+    {
+      "LogisticRegression": 0.5289,
+      "LinearSVC": 0.5344,
+      "ComplementNB": 0.5189,
+      "MultinomialNB": 0.4333,
+      "seed": 999,
+      "winner": "LinearSVC"
+    },
+    {
+      "LogisticRegression": 0.5334,
+      "LinearSVC": 0.5211,
+      "ComplementNB": 0.5301,
+      "MultinomialNB": 0.4378,
+      "seed": 1,
+      "winner": "LogisticRegression"
+    },
+    {
+      "LogisticRegression": 0.5255,
+      "LinearSVC": 0.5299,
+      "ComplementNB": 0.5199,
+      "MultinomialNB": 0.4578,
+      "seed": 2,
+      "winner": "LinearSVC"
+    },
+    {
+      "LogisticRegression": 0.5323,
+      "LinearSVC": 0.5256,
+      "ComplementNB": 0.5178,
+      "MultinomialNB": 0.4523,
+      "seed": 3,
+      "winner": "LogisticRegression"
+    },
+    {
+      "LogisticRegression": 0.54,
+      "LinearSVC": 0.5333,
+      "ComplementNB": 0.5244,
+      "MultinomialNB": 0.4656,
+      "seed": 4,
+      "winner": "LogisticRegression"
+    }
+  ],
+  "wins": {
+    "LogisticRegression": 6,
+    "LinearSVC": 3,
+    "ComplementNB": 1,
+    "MultinomialNB": 0
+  },
+  "means": {
+    "LogisticRegression": 0.5355,
+    "LinearSVC": 0.5308,
+    "ComplementNB": 0.525,
+    "MultinomialNB": 0.4527
+  },
+  "sample_stds": {
+    "LogisticRegression": 0.0102,
+    "LinearSVC": 0.005,
+    "ComplementNB": 0.0109,
+    "MultinomialNB": 0.0116
+  }
+}

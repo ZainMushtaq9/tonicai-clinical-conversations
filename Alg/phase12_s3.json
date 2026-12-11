@@ -1,0 +1,53 @@
+{
+  "method": "delexicalised text replaces every train-vocabulary clinical name with a __TYPE__ token, longest names first, speaker roles kept; gold-concept ceiling uses only gold fact names from the target JSON; same grouped CV seed 42 and same validation set as the headline arms",
+  "results": {
+    "delexicalised_clinical_domain": {
+      "cv_mean": 0.7856,
+      "cv_std_pop": 0.0452,
+      "folds": [
+        0.7556,
+        0.7389,
+        0.8222,
+        0.7556,
+        0.8556
+      ],
+      "validation_accuracy": 0.285
+    },
+    "delexicalised_encounter_type": {
+      "cv_mean": 0.4867,
+      "cv_std_pop": 0.0245,
+      "folds": [
+        0.4778,
+        0.5167,
+        0.5111,
+        0.45,
+        0.4778
+      ],
+      "validation_accuracy": 0.165
+    },
+    "gold_concept_ceiling_clinical_domain": {
+      "cv_mean": 0.9533,
+      "cv_std_pop": 0.0178,
+      "folds": [
+        0.9667,
+        0.9667,
+        0.9667,
+        0.9444,
+        0.9222
+      ],
+      "validation_accuracy": 0.14
+    },
+    "gold_concept_ceiling_encounter_type": {
+      "cv_mean": 0.3733,
+      "cv_std_pop": 0.0413,
+      "folds": [
+        0.3,
+        0.4111,
+        0.3556,
+        0.4,
+        0.4
+      ],
+      "validation_accuracy": 0.14
+    }
+  }
+}

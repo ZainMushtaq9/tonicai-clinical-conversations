@@ -1,0 +1,6 @@
+model,cv_fold_1,cv_fold_2,cv_fold_3,cv_fold_4,cv_fold_5,cv_mean,cv_std,test_accuracy,validation_clean_accuracy,validation_noisy_accuracy,kept,provenance
+LogisticRegression,0.9236,0.9375,0.9375,0.9097,0.9514,0.9319,0.0142,0.9389,0.3,0.28,True,phase12_alt_final_run_2026-12-09
+LinearSVC,0.9236,0.9167,0.9444,0.9097,0.9583,0.9306,0.0181,0.9556,,,True,phase12_alt_final_run_2026-12-09
+ComplementNB,0.8889,0.9236,0.9444,0.9097,0.9167,0.9167,0.0181,0.9278,,,True,phase12_alt_final_run_2026-12-09
+RandomForest,0.9097,0.8611,0.9375,0.8889,0.8819,0.8958,0.026,0.8722,,,False,phase12_alt_final_run_2026-12-09
+LogisticRegression_tuned_C10.0,0.9375,0.9375,0.9444,0.9236,0.9583,0.9403,0.0113,0.9556,0.3,0.29,True,phase12_alt_final_run_2026-12-09

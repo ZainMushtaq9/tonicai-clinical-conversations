@@ -1,0 +1,102 @@
+{
+  "method": "GroupShuffleSplit test_size 0.2, 10 seeds, TF-IDF max_features 8000 1-2 grams sublinear, fit on 720 rows, test on 180 rows",
+  "seeds": [
+    42,
+    7,
+    123,
+    0,
+    2026,
+    999,
+    1,
+    2,
+    3,
+    4
+  ],
+  "rows": [
+    {
+      "split_seed": 42,
+      "n_train": 720,
+      "n_test": 180,
+      "test_scenarios": 90,
+      "LogisticRegression_C10_test_accuracy": 0.9556,
+      "LinearSVC_C1_test_accuracy": 0.9556
+    },
+    {
+      "split_seed": 7,
+      "n_train": 720,
+      "n_test": 180,
+      "test_scenarios": 90,
+      "LogisticRegression_C10_test_accuracy": 0.9444,
+      "LinearSVC_C1_test_accuracy": 0.9333
+    },
+    {
+      "split_seed": 123,
+      "n_train": 720,
+      "n_test": 180,
+      "test_scenarios": 90,
+      "LogisticRegression_C10_test_accuracy": 0.9111,
+      "LinearSVC_C1_test_accuracy": 0.9167
+    },
+    {
+      "split_seed": 0,
+      "n_train": 720,
+      "n_test": 180,
+      "test_scenarios": 90,
+      "LogisticRegression_C10_test_accuracy": 0.9722,
+      "LinearSVC_C1_test_accuracy": 0.9667
+    },
+    {
+      "split_seed": 2026,
+      "n_train": 720,
+      "n_test": 180,
+      "test_scenarios": 90,
+      "LogisticRegression_C10_test_accuracy": 0.9333,
+      "LinearSVC_C1_test_accuracy": 0.9333
+    },
+    {
+      "split_seed": 999,
+      "n_train": 720,
+      "n_test": 180,
+      "test_scenarios": 90,
+      "LogisticRegression_C10_test_accuracy": 0.9611,
+      "LinearSVC_C1_test_accuracy": 0.9444
+    },
+    {
+      "split_seed": 1,
+      "n_train": 720,
+      "n_test": 180,
+      "test_scenarios": 90,
+      "LogisticRegression_C10_test_accuracy": 0.9333,
+      "LinearSVC_C1_test_accuracy": 0.9444
+    },
+    {
+      "split_seed": 2,
+      "n_train": 720,
+      "n_test": 180,
+      "test_scenarios": 90,
+      "LogisticRegression_C10_test_accuracy": 0.9611,
+      "LinearSVC_C1_test_accuracy": 0.9611
+    },
+    {
+      "split_seed": 3,
+      "n_train": 720,
+      "n_test": 180,
+      "test_scenarios": 90,
+      "LogisticRegression_C10_test_accuracy": 0.9556,
+      "LinearSVC_C1_test_accuracy": 0.9556
+    },
+    {
+      "split_seed": 4,
+      "n_train": 720,
+      "n_test": 180,
+      "test_scenarios": 90,
+      "LogisticRegression_C10_test_accuracy": 0.9611,
+      "LinearSVC_C1_test_accuracy": 0.9556
+    }
+  ],
+  "LogisticRegression_C10_mean": 0.9489,
+  "LogisticRegression_C10_sample_std": 0.0183,
+  "LinearSVC_C1_mean": 0.9467,
+  "LinearSVC_C1_sample_std": 0.0153,
+  "elapsed_seconds": 61.5
+}

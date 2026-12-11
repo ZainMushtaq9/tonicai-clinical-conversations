@@ -1,0 +1,115 @@
+{
+  "method": "nonparametric percentile bootstrap, 10000 resamples, seed 42, 95 percent CI = 2.5/97.5 percentiles; accuracy resamples per-record correctness, KG F1 resamples per-record TP/FP/FN sums",
+  "results": {
+    "encounter_LogisticRegression": [
+      0.175,
+      0.125,
+      0.23
+    ],
+    "encounter_LinearSVC": [
+      0.165,
+      0.115,
+      0.22
+    ],
+    "encounter_ComplementNB": [
+      0.195,
+      0.14,
+      0.25
+    ],
+    "encounter_MultinomialNB": [
+      0.125,
+      0.08,
+      0.17
+    ],
+    "clinical_domain": [
+      0.265,
+      0.205,
+      0.325
+    ],
+    "difficulty_tier": [
+      0.42,
+      0.355,
+      0.49
+    ],
+    "escalation": [
+      0.88,
+      0.835,
+      0.925
+    ],
+    "kg_micro_validation-clean": [
+      0.6915,
+      0.6642,
+      0.718
+    ],
+    "kg_conditions_validation-clean": [
+      0.625,
+      0.5614,
+      0.6848
+    ],
+    "kg_symptoms_validation-clean": [
+      0.404,
+      0.3399,
+      0.4677
+    ],
+    "kg_medications_validation-clean": [
+      0.9203,
+      0.8942,
+      0.9437
+    ],
+    "kg_measurements_validation-clean": [
+      0.7064,
+      0.6389,
+      0.7679
+    ],
+    "kg_micro_validation-noisy": [
+      0.6643,
+      0.6355,
+      0.6921
+    ],
+    "kg_conditions_validation-noisy": [
+      0.625,
+      0.5614,
+      0.6848
+    ],
+    "kg_symptoms_validation-noisy": [
+      0.401,
+      0.3368,
+      0.4643
+    ],
+    "kg_medications_validation-noisy": [
+      0.8621,
+      0.8214,
+      0.8968
+    ],
+    "kg_measurements_validation-noisy": [
+      0.7064,
+      0.6389,
+      0.7679
+    ],
+    "kg_micro_challenge-clean": [
+      0.6573,
+      0.6108,
+      0.7035
+    ],
+    "kg_conditions_challenge-clean": [
+      0.64,
+      0.5172,
+      0.7432
+    ],
+    "kg_symptoms_challenge-clean": [
+      0.4455,
+      0.3558,
+      0.5377
+    ],
+    "kg_medications_challenge-clean": [
+      0.9011,
+      0.8439,
+      0.9474
+    ],
+    "kg_measurements_challenge-clean": [
+      0.6777,
+      0.6,
+      0.7563
+    ]
+  }
+}

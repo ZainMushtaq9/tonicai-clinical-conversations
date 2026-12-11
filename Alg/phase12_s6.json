@@ -1,0 +1,145 @@
+{
+  "method": "OOF predictions from 5-fold StratifiedGroupKFold seed 42, n = 900; paired bootstrap 10000 resamples seed 42; Holm correction over 6 pairs; McNemar exact binomial two-sided on validation n = 200",
+  "pairs": [
+    {
+      "pair": [
+        "LogisticRegression",
+        "LinearSVC"
+      ],
+      "oof_diff": -0.0078,
+      "ci": [
+        -0.0222,
+        0.0056
+      ],
+      "paired_bootstrap_p": 0.3016,
+      "mcnemar_b": 8,
+      "mcnemar_c": 6,
+      "mcnemar_p": 0.7905
+    },
+    {
+      "pair": [
+        "LogisticRegression",
+        "ComplementNB"
+      ],
+      "oof_diff": -0.0022,
+      "ci": [
+        -0.0222,
+        0.0178
+      ],
+      "paired_bootstrap_p": 0.8832,
+      "mcnemar_b": 10,
+      "mcnemar_c": 14,
+      "mcnemar_p": 0.5413
+    },
+    {
+      "pair": [
+        "LogisticRegression",
+        "MultinomialNB"
+      ],
+      "oof_diff": 0.0744,
+      "ci": [
+        0.0456,
+        0.1022
+      ],
+      "paired_bootstrap_p": 0.0,
+      "mcnemar_b": 16,
+      "mcnemar_c": 6,
+      "mcnemar_p": 0.0525
+    },
+    {
+      "pair": [
+        "LinearSVC",
+        "ComplementNB"
+      ],
+      "oof_diff": 0.0056,
+      "ci": [
+        -0.0144,
+        0.0256
+      ],
+      "paired_bootstrap_p": 0.6084,
+      "mcnemar_b": 6,
+      "mcnemar_c": 12,
+      "mcnemar_p": 0.2379
+    },
+    {
+      "pair": [
+        "LinearSVC",
+        "MultinomialNB"
+      ],
+      "oof_diff": 0.0822,
+      "ci": [
+        0.0533,
+        0.1111
+      ],
+      "paired_bootstrap_p": 0.0,
+      "mcnemar_b": 19,
+      "mcnemar_c": 11,
+      "mcnemar_p": 0.2005
+    },
+    {
+      "pair": [
+        "ComplementNB",
+        "MultinomialNB"
+      ],
+      "oof_diff": 0.0767,
+      "ci": [
+        0.0489,
+        0.1044
+      ],
+      "paired_bootstrap_p": 0.0,
+      "mcnemar_b": 22,
+      "mcnemar_c": 8,
+      "mcnemar_p": 0.0161
+    }
+  ],
+  "holm": [
+    {
+      "pair": [
+        "LogisticRegression",
+        "MultinomialNB"
+      ],
+      "p": 0.0,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "pair": [
+        "LinearSVC",
+        "MultinomialNB"
+      ],
+      "p": 0.0,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "pair": [
+        "ComplementNB",
+        "MultinomialNB"
+      ],
+      "p": 0.0,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "pair": [
+        "LogisticRegression",
+        "LinearSVC"
+      ],
+      "p": 0.3016,
+      "holm_adjusted_p": 0.9048
+    },
+    {
+      "pair": [
+        "LinearSVC",
+        "ComplementNB"
+      ],
+      "p": 0.6084,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "pair": [
+        "LogisticRegression",
+        "ComplementNB"
+      ],
+      "p": 0.8832,
+      "holm_adjusted_p": 1.0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+model,task,train_accuracy,validation_accuracy,challenge_accuracy,cv_mean,cv_std,provenance
+LogisticRegression encounter_type,encounter_type,1.0,0.175,0.16,,,phase12_final_run_2026-12-09
+LinearSVC encounter_type,encounter_type,1.0,0.165,0.12,0.5267,0.0226,phase12_final_run_2026-12-09
+ComplementNB encounter_type,encounter_type,0.9889,0.195,0.16,,,phase12_final_run_2026-12-09
+MultinomialNB encounter_type,encounter_type,0.9633,0.125,0.14,,,phase12_final_run_2026-12-09
+LogisticRegression clinical_domain,clinical_domain,1.0,0.265,0.16,,,phase12_final_run_2026-12-09
+LogisticRegression escalation,escalation,1.0,0.88,0.8,,,phase12_final_run_2026-12-09
+LogisticRegression difficulty_tier,difficulty_tier,1.0,0.42,0.55,,,phase12_final_run_2026-12-09
+LogisticRegression C1 min_df3 encounter_type,encounter_type,0.9944,0.165,0.11,,,phase12_final_run_2026-12-09
+LogisticRegression C1 min_df3 clinical_domain,clinical_domain,1.0,0.27,0.16,,,phase12_final_run_2026-12-09
+KG extractor validation-clean,kg_extraction,,0.6915,,,,phase12_final_run_2026-12-09
+KG extractor validation-noisy,kg_extraction,,0.6643,,,,phase12_final_run_2026-12-09
+KG extractor challenge-clean,kg_extraction,,,0.6573,,,phase12_final_run_2026-12-09

@@ -1,0 +1,11 @@
+LogisticRegression,LinearSVC,ComplementNB,MultinomialNB,seed,winner
+0.5189,0.5267,0.5211,0.4444,42,LinearSVC
+0.5356,0.5333,0.5111,0.47,7,LogisticRegression
+0.5411,0.5344,0.52,0.4589,123,LogisticRegression
+0.5544,0.5378,0.5389,0.4567,0,LogisticRegression
+0.5454,0.532,0.5476,0.4499,2026,ComplementNB
+0.5289,0.5344,0.5189,0.4333,999,LinearSVC
+0.5334,0.5211,0.5301,0.4378,1,LogisticRegression
+0.5255,0.5299,0.5199,0.4578,2,LinearSVC
+0.5323,0.5256,0.5178,0.4523,3,LogisticRegression
+0.54,0.5333,0.5244,0.4656,4,LogisticRegression

@@ -1,0 +1,16 @@
+evaluation_set,fact_type,precision,recall,f1,tp,fp,fn,provenance
+validation clean,conditions,0.5488,0.4737,0.5085,45,37,50,phase12_alt_final_run_2026-12-09
+validation clean,symptoms,0.3557,0.4107,0.3812,69,125,99,phase12_alt_final_run_2026-12-09
+validation clean,medications,0.9961,0.8581,0.922,254,1,42,phase12_alt_final_run_2026-12-09
+validation clean,measurements,0.6165,0.82,0.7039,82,51,18,phase12_alt_final_run_2026-12-09
+validation clean,micro_all,0.6777,0.6829,0.6803,450,214,209,phase12_alt_final_run_2026-12-09
+validation production_like,conditions,0.5488,0.4737,0.5085,45,37,50,phase12_alt_final_run_2026-12-09
+validation production_like,symptoms,0.356,0.4048,0.3788,68,123,100,phase12_alt_final_run_2026-12-09
+validation production_like,medications,0.9956,0.7601,0.8621,225,1,71,phase12_alt_final_run_2026-12-09
+validation production_like,measurements,0.6165,0.82,0.7039,82,51,18,phase12_alt_final_run_2026-12-09
+validation production_like,micro_all,0.6646,0.6373,0.6507,420,212,239,phase12_alt_final_run_2026-12-09
+challenge clean,conditions,0.7556,0.4658,0.5763,34,11,39,phase12_alt_final_run_2026-12-09
+challenge clean,symptoms,0.4112,0.4536,0.4314,44,63,53,phase12_alt_final_run_2026-12-09
+challenge clean,medications,1.0,0.82,0.9011,82,0,18,phase12_alt_final_run_2026-12-09
+challenge clean,measurements,0.5882,0.8,0.678,40,28,10,phase12_alt_final_run_2026-12-09
+challenge clean,micro_all,0.6623,0.625,0.6431,200,102,120,phase12_alt_final_run_2026-12-09

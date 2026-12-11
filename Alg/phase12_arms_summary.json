@@ -1,0 +1,1191 @@
+{
+  "s1_canonical": {
+    "method": "StratifiedGroupKFold 5-fold, 10 fold-seeds, TF-IDF max_features 8000 1-2 grams sublinear, encounter_type, n = 900 train records, 450 scenarios; seed SD is the sample standard deviation (ddof=1) across the 10 seed means; within-seed CV std is the population standard deviation (ddof=0)",
+    "seeds": [
+      42,
+      7,
+      123,
+      0,
+      2026,
+      999,
+      1,
+      2,
+      3,
+      4
+    ],
+    "rows": [
+      {
+        "LogisticRegression": 0.5189,
+        "LinearSVC": 0.5267,
+        "ComplementNB": 0.5211,
+        "MultinomialNB": 0.4444,
+        "seed": 42,
+        "winner": "LinearSVC"
+      },
+      {
+        "LogisticRegression": 0.5356,
+        "LinearSVC": 0.5333,
+        "ComplementNB": 0.5111,
+        "MultinomialNB": 0.47,
+        "seed": 7,
+        "winner": "LogisticRegression"
+      },
+      {
+        "LogisticRegression": 0.5411,
+        "LinearSVC": 0.5344,
+        "ComplementNB": 0.52,
+        "MultinomialNB": 0.4589,
+        "seed": 123,
+        "winner": "LogisticRegression"
+      },
+      {
+        "LogisticRegression": 0.5544,
+        "LinearSVC": 0.5378,
+        "ComplementNB": 0.5389,
+        "MultinomialNB": 0.4567,
+        "seed": 0,
+        "winner": "LogisticRegression"
+      },
+      {
+        "LogisticRegression": 0.5454,
+        "LinearSVC": 0.532,
+        "ComplementNB": 0.5476,
+        "MultinomialNB": 0.4499,
+        "seed": 2026,
+        "winner": "ComplementNB"
+      },
+      {
+        "LogisticRegression": 0.5289,
+        "LinearSVC": 0.5344,
+        "ComplementNB": 0.5189,
+        "MultinomialNB": 0.4333,
+        "seed": 999,
+        "winner": "LinearSVC"
+      },
+      {
+        "LogisticRegression": 0.5334,
+        "LinearSVC": 0.5211,
+        "ComplementNB": 0.5301,
+        "MultinomialNB": 0.4378,
+        "seed": 1,
+        "winner": "LogisticRegression"
+      },
+      {
+        "LogisticRegression": 0.5255,
+        "LinearSVC": 0.5299,
+        "ComplementNB": 0.5199,
+        "MultinomialNB": 0.4578,
+        "seed": 2,
+        "winner": "LinearSVC"
+      },
+      {
+        "LogisticRegression": 0.5323,
+        "LinearSVC": 0.5256,
+        "ComplementNB": 0.5178,
+        "MultinomialNB": 0.4523,
+        "seed": 3,
+        "winner": "LogisticRegression"
+      },
+      {
+        "LogisticRegression": 0.54,
+        "LinearSVC": 0.5333,
+        "ComplementNB": 0.5244,
+        "MultinomialNB": 0.4656,
+        "seed": 4,
+        "winner": "LogisticRegression"
+      }
+    ],
+    "wins": {
+      "LogisticRegression": 6,
+      "LinearSVC": 3,
+      "ComplementNB": 1,
+      "MultinomialNB": 0
+    },
+    "means": {
+      "LogisticRegression": 0.5355,
+      "LinearSVC": 0.5308,
+      "ComplementNB": 0.525,
+      "MultinomialNB": 0.4527
+    },
+    "sample_stds": {
+      "LogisticRegression": 0.0102,
+      "LinearSVC": 0.005,
+      "ComplementNB": 0.0109,
+      "MultinomialNB": 0.0116
+    }
+  },
+  "bootstrap": {
+    "encounter_LogisticRegression": [
+      0.175,
+      0.125,
+      0.23
+    ],
+    "encounter_LinearSVC": [
+      0.165,
+      0.115,
+      0.22
+    ],
+    "encounter_ComplementNB": [
+      0.195,
+      0.14,
+      0.25
+    ],
+    "encounter_MultinomialNB": [
+      0.125,
+      0.08,
+      0.17
+    ],
+    "clinical_domain": [
+      0.265,
+      0.205,
+      0.325
+    ],
+    "difficulty_tier": [
+      0.42,
+      0.355,
+      0.49
+    ],
+    "escalation": [
+      0.88,
+      0.835,
+      0.925
+    ],
+    "kg_micro_validation-clean": [
+      0.6915,
+      0.6642,
+      0.718
+    ],
+    "kg_conditions_validation-clean": [
+      0.625,
+      0.5614,
+      0.6848
+    ],
+    "kg_symptoms_validation-clean": [
+      0.404,
+      0.3399,
+      0.4677
+    ],
+    "kg_medications_validation-clean": [
+      0.9203,
+      0.8942,
+      0.9437
+    ],
+    "kg_measurements_validation-clean": [
+      0.7064,
+      0.6389,
+      0.7679
+    ],
+    "kg_micro_validation-noisy": [
+      0.6643,
+      0.6355,
+      0.6921
+    ],
+    "kg_conditions_validation-noisy": [
+      0.625,
+      0.5614,
+      0.6848
+    ],
+    "kg_symptoms_validation-noisy": [
+      0.401,
+      0.3368,
+      0.4643
+    ],
+    "kg_medications_validation-noisy": [
+      0.8621,
+      0.8214,
+      0.8968
+    ],
+    "kg_measurements_validation-noisy": [
+      0.7064,
+      0.6389,
+      0.7679
+    ],
+    "kg_micro_challenge-clean": [
+      0.6573,
+      0.6108,
+      0.7035
+    ],
+    "kg_conditions_challenge-clean": [
+      0.64,
+      0.5172,
+      0.7432
+    ],
+    "kg_symptoms_challenge-clean": [
+      0.4455,
+      0.3558,
+      0.5377
+    ],
+    "kg_medications_challenge-clean": [
+      0.9011,
+      0.8439,
+      0.9474
+    ],
+    "kg_measurements_challenge-clean": [
+      0.6777,
+      0.6,
+      0.7563
+    ]
+  },
+  "s6_pairs": [
+    {
+      "pair": [
+        "LogisticRegression",
+        "LinearSVC"
+      ],
+      "oof_diff": -0.0078,
+      "ci": [
+        -0.0222,
+        0.0056
+      ],
+      "paired_bootstrap_p": 0.3016,
+      "mcnemar_b": 8,
+      "mcnemar_c": 6,
+      "mcnemar_p": 0.7905
+    },
+    {
+      "pair": [
+        "LogisticRegression",
+        "ComplementNB"
+      ],
+      "oof_diff": -0.0022,
+      "ci": [
+        -0.0222,
+        0.0178
+      ],
+      "paired_bootstrap_p": 0.8832,
+      "mcnemar_b": 10,
+      "mcnemar_c": 14,
+      "mcnemar_p": 0.5413
+    },
+    {
+      "pair": [
+        "LogisticRegression",
+        "MultinomialNB"
+      ],
+      "oof_diff": 0.0744,
+      "ci": [
+        0.0456,
+        0.1022
+      ],
+      "paired_bootstrap_p": 0.0,
+      "mcnemar_b": 16,
+      "mcnemar_c": 6,
+      "mcnemar_p": 0.0525
+    },
+    {
+      "pair": [
+        "LinearSVC",
+        "ComplementNB"
+      ],
+      "oof_diff": 0.0056,
+      "ci": [
+        -0.0144,
+        0.0256
+      ],
+      "paired_bootstrap_p": 0.6084,
+      "mcnemar_b": 6,
+      "mcnemar_c": 12,
+      "mcnemar_p": 0.2379
+    },
+    {
+      "pair": [
+        "LinearSVC",
+        "MultinomialNB"
+      ],
+      "oof_diff": 0.0822,
+      "ci": [
+        0.0533,
+        0.1111
+      ],
+      "paired_bootstrap_p": 0.0,
+      "mcnemar_b": 19,
+      "mcnemar_c": 11,
+      "mcnemar_p": 0.2005
+    },
+    {
+      "pair": [
+        "ComplementNB",
+        "MultinomialNB"
+      ],
+      "oof_diff": 0.0767,
+      "ci": [
+        0.0489,
+        0.1044
+      ],
+      "paired_bootstrap_p": 0.0,
+      "mcnemar_b": 22,
+      "mcnemar_c": 8,
+      "mcnemar_p": 0.0161
+    }
+  ],
+  "s6_holm": [
+    {
+      "pair": [
+        "LogisticRegression",
+        "MultinomialNB"
+      ],
+      "p": 0.0,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "pair": [
+        "LinearSVC",
+        "MultinomialNB"
+      ],
+      "p": 0.0,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "pair": [
+        "ComplementNB",
+        "MultinomialNB"
+      ],
+      "p": 0.0,
+      "holm_adjusted_p": 0.0
+    },
+    {
+      "pair": [
+        "LogisticRegression",
+        "LinearSVC"
+      ],
+      "p": 0.3016,
+      "holm_adjusted_p": 0.9048
+    },
+    {
+      "pair": [
+        "LinearSVC",
+        "ComplementNB"
+      ],
+      "p": 0.6084,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "pair": [
+        "LogisticRegression",
+        "ComplementNB"
+      ],
+      "p": 0.8832,
+      "holm_adjusted_p": 1.0
+    }
+  ],
+  "s9_per_class": [
+    {
+      "encounter_type": "escalation",
+      "n_true": 22,
+      "n_pred": 13,
+      "tp": 7,
+      "fp": 6,
+      "fn": 15,
+      "precision": 0.5385,
+      "recall": 0.3182,
+      "f1": 0.4,
+      "f1_ci": [
+        0.1739,
+        0.5946
+      ]
+    },
+    {
+      "encounter_type": "followup_scheduling",
+      "n_true": 22,
+      "n_pred": 19,
+      "tp": 1,
+      "fp": 18,
+      "fn": 21,
+      "precision": 0.0526,
+      "recall": 0.0455,
+      "f1": 0.0488,
+      "f1_ci": [
+        0.0,
+        0.1579
+      ]
+    },
+    {
+      "encounter_type": "medication_adherence",
+      "n_true": 22,
+      "n_pred": 29,
+      "tp": 2,
+      "fp": 27,
+      "fn": 20,
+      "precision": 0.069,
+      "recall": 0.0909,
+      "f1": 0.0784,
+      "f1_ci": [
+        0.0,
+        0.1887
+      ]
+    },
+    {
+      "encounter_type": "medication_question_or_refill",
+      "n_true": 22,
+      "n_pred": 33,
+      "tp": 6,
+      "fp": 27,
+      "fn": 16,
+      "precision": 0.1818,
+      "recall": 0.2727,
+      "f1": 0.2182,
+      "f1_ci": [
+        0.0769,
+        0.3662
+      ]
+    },
+    {
+      "encounter_type": "medication_reconciliation",
+      "n_true": 22,
+      "n_pred": 9,
+      "tp": 2,
+      "fp": 7,
+      "fn": 20,
+      "precision": 0.2222,
+      "recall": 0.0909,
+      "f1": 0.129,
+      "f1_ci": [
+        0.0,
+        0.3
+      ]
+    },
+    {
+      "encounter_type": "post_discharge_checkin",
+      "n_true": 22,
+      "n_pred": 40,
+      "tp": 5,
+      "fp": 35,
+      "fn": 17,
+      "precision": 0.125,
+      "recall": 0.2273,
+      "f1": 0.1613,
+      "f1_ci": [
+        0.037,
+        0.2857
+      ]
+    },
+    {
+      "encounter_type": "results_review",
+      "n_true": 22,
+      "n_pred": 19,
+      "tp": 6,
+      "fp": 13,
+      "fn": 16,
+      "precision": 0.3158,
+      "recall": 0.2727,
+      "f1": 0.2927,
+      "f1_ci": [
+        0.1081,
+        0.4681
+      ]
+    },
+    {
+      "encounter_type": "routine_followup",
+      "n_true": 22,
+      "n_pred": 5,
+      "tp": 0,
+      "fp": 5,
+      "fn": 22,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "f1_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "encounter_type": "symptom_report",
+      "n_true": 24,
+      "n_pred": 33,
+      "tp": 4,
+      "fp": 29,
+      "fn": 20,
+      "precision": 0.1212,
+      "recall": 0.1667,
+      "f1": 0.1404,
+      "f1_ci": [
+        0.0339,
+        0.2667
+      ]
+    }
+  ],
+  "s9_by_domain": {
+    "cardiometabolic_followup": {
+      "n": 32,
+      "encounter_accuracy": 0.1875
+    },
+    "cardiovascular_symptom": {
+      "n": 32,
+      "encounter_accuracy": 0.125
+    },
+    "chronic_care_coordination": {
+      "n": 34,
+      "encounter_accuracy": 0.2353
+    },
+    "medication_management": {
+      "n": 34,
+      "encounter_accuracy": 0.0882
+    },
+    "post_discharge_checkin": {
+      "n": 34,
+      "encounter_accuracy": 0.1176
+    },
+    "respiratory_followup": {
+      "n": 34,
+      "encounter_accuracy": 0.2353
+    }
+  },
+  "s9_by_difficulty": {
+    "hard": {
+      "n": 40,
+      "encounter_accuracy": 0.1
+    },
+    "moderate": {
+      "n": 90,
+      "encounter_accuracy": 0.1667
+    },
+    "routine": {
+      "n": 70,
+      "encounter_accuracy": 0.2
+    }
+  },
+  "s5_calibration": {
+    "clinical_domain": {
+      "uncalibrated": {
+        "brier": 0.812,
+        "ece": 0.1052,
+        "bins": [
+          {
+            "bin": [
+              0.0,
+              0.1
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.1,
+              0.2
+            ],
+            "n": 1,
+            "confidence": 0.1956,
+            "accuracy": 0.0
+          },
+          {
+            "bin": [
+              0.2,
+              0.3
+            ],
+            "n": 60,
+            "confidence": 0.258,
+            "accuracy": 0.2333
+          },
+          {
+            "bin": [
+              0.3,
+              0.4
+            ],
+            "n": 63,
+            "confidence": 0.3395,
+            "accuracy": 0.2063
+          },
+          {
+            "bin": [
+              0.4,
+              0.5
+            ],
+            "n": 53,
+            "confidence": 0.4425,
+            "accuracy": 0.3019
+          },
+          {
+            "bin": [
+              0.5,
+              0.6
+            ],
+            "n": 15,
+            "confidence": 0.5435,
+            "accuracy": 0.6667
+          },
+          {
+            "bin": [
+              0.6,
+              0.7
+            ],
+            "n": 6,
+            "confidence": 0.6532,
+            "accuracy": 0.6667
+          },
+          {
+            "bin": [
+              0.7,
+              0.8
+            ],
+            "n": 1,
+            "confidence": 0.7965,
+            "accuracy": 0.0
+          },
+          {
+            "bin": [
+              0.8,
+              0.9
+            ],
+            "n": 1,
+            "confidence": 0.8009,
+            "accuracy": 0.0
+          },
+          {
+            "bin": [
+              0.9,
+              1.0
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          }
+        ]
+      },
+      "sigmoid": {
+        "brier": 0.827,
+        "ece": 0.1239,
+        "bins": [
+          {
+            "bin": [
+              0.0,
+              0.1
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.1,
+              0.2
+            ],
+            "n": 2,
+            "confidence": 0.1921,
+            "accuracy": 0.0
+          },
+          {
+            "bin": [
+              0.2,
+              0.3
+            ],
+            "n": 67,
+            "confidence": 0.258,
+            "accuracy": 0.1642
+          },
+          {
+            "bin": [
+              0.3,
+              0.4
+            ],
+            "n": 51,
+            "confidence": 0.3582,
+            "accuracy": 0.2745
+          },
+          {
+            "bin": [
+              0.4,
+              0.5
+            ],
+            "n": 31,
+            "confidence": 0.4259,
+            "accuracy": 0.2258
+          },
+          {
+            "bin": [
+              0.5,
+              0.6
+            ],
+            "n": 33,
+            "confidence": 0.5438,
+            "accuracy": 0.4242
+          },
+          {
+            "bin": [
+              0.6,
+              0.7
+            ],
+            "n": 12,
+            "confidence": 0.6356,
+            "accuracy": 0.5
+          },
+          {
+            "bin": [
+              0.7,
+              0.8
+            ],
+            "n": 2,
+            "confidence": 0.7862,
+            "accuracy": 1.0
+          },
+          {
+            "bin": [
+              0.8,
+              0.9
+            ],
+            "n": 2,
+            "confidence": 0.8142,
+            "accuracy": 0.0
+          },
+          {
+            "bin": [
+              0.9,
+              1.0
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          }
+        ]
+      },
+      "isotonic": {
+        "brier": 1.3086,
+        "ece": 0.584,
+        "bins": [
+          {
+            "bin": [
+              0.0,
+              0.1
+            ],
+            "n": 21,
+            "confidence": 0.0,
+            "accuracy": 0.0952
+          },
+          {
+            "bin": [
+              0.1,
+              0.2
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.2,
+              0.3
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.3,
+              0.4
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.4,
+              0.5
+            ],
+            "n": 6,
+            "confidence": 0.5,
+            "accuracy": 0.0
+          },
+          {
+            "bin": [
+              0.5,
+              0.6
+            ],
+            "n": 14,
+            "confidence": 0.5562,
+            "accuracy": 0.2143
+          },
+          {
+            "bin": [
+              0.6,
+              0.7
+            ],
+            "n": 5,
+            "confidence": 0.6645,
+            "accuracy": 0.4
+          },
+          {
+            "bin": [
+              0.7,
+              0.8
+            ],
+            "n": 9,
+            "confidence": 0.7729,
+            "accuracy": 0.3333
+          },
+          {
+            "bin": [
+              0.8,
+              0.9
+            ],
+            "n": 9,
+            "confidence": 0.8593,
+            "accuracy": 0.2222
+          },
+          {
+            "bin": [
+              0.9,
+              1.0
+            ],
+            "n": 136,
+            "confidence": 1.0,
+            "accuracy": 0.2941
+          }
+        ]
+      }
+    },
+    "encounter_type": {
+      "uncalibrated": {
+        "brier": 0.8938,
+        "ece": 0.0759,
+        "bins": [
+          {
+            "bin": [
+              0.0,
+              0.1
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.1,
+              0.2
+            ],
+            "n": 81,
+            "confidence": 0.1756,
+            "accuracy": 0.1481
+          },
+          {
+            "bin": [
+              0.2,
+              0.3
+            ],
+            "n": 95,
+            "confidence": 0.2398,
+            "accuracy": 0.1474
+          },
+          {
+            "bin": [
+              0.3,
+              0.4
+            ],
+            "n": 22,
+            "confidence": 0.3318,
+            "accuracy": 0.1818
+          },
+          {
+            "bin": [
+              0.4,
+              0.5
+            ],
+            "n": 2,
+            "confidence": 0.4313,
+            "accuracy": 0.0
+          },
+          {
+            "bin": [
+              0.5,
+              0.6
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.6,
+              0.7
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.7,
+              0.8
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.8,
+              0.9
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.9,
+              1.0
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          }
+        ]
+      },
+      "sigmoid": {
+        "brier": 0.8898,
+        "ece": 0.0443,
+        "bins": [
+          {
+            "bin": [
+              0.0,
+              0.1
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.1,
+              0.2
+            ],
+            "n": 181,
+            "confidence": 0.1611,
+            "accuracy": 0.1381
+          },
+          {
+            "bin": [
+              0.2,
+              0.3
+            ],
+            "n": 19,
+            "confidence": 0.2264,
+            "accuracy": 0.4737
+          },
+          {
+            "bin": [
+              0.3,
+              0.4
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.4,
+              0.5
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.5,
+              0.6
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.6,
+              0.7
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.7,
+              0.8
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.8,
+              0.9
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.9,
+              1.0
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          }
+        ]
+      },
+      "isotonic": {
+        "brier": 1.0097,
+        "ece": 0.2436,
+        "bins": [
+          {
+            "bin": [
+              0.0,
+              0.1
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          },
+          {
+            "bin": [
+              0.1,
+              0.2
+            ],
+            "n": 1,
+            "confidence": 0.1896,
+            "accuracy": 0.0
+          },
+          {
+            "bin": [
+              0.2,
+              0.3
+            ],
+            "n": 43,
+            "confidence": 0.2671,
+            "accuracy": 0.2326
+          },
+          {
+            "bin": [
+              0.3,
+              0.4
+            ],
+            "n": 49,
+            "confidence": 0.3475,
+            "accuracy": 0.2245
+          },
+          {
+            "bin": [
+              0.4,
+              0.5
+            ],
+            "n": 40,
+            "confidence": 0.4581,
+            "accuracy": 0.2
+          },
+          {
+            "bin": [
+              0.5,
+              0.6
+            ],
+            "n": 40,
+            "confidence": 0.5439,
+            "accuracy": 0.15
+          },
+          {
+            "bin": [
+              0.6,
+              0.7
+            ],
+            "n": 13,
+            "confidence": 0.6352,
+            "accuracy": 0.1538
+          },
+          {
+            "bin": [
+              0.7,
+              0.8
+            ],
+            "n": 11,
+            "confidence": 0.7482,
+            "accuracy": 0.1818
+          },
+          {
+            "bin": [
+              0.8,
+              0.9
+            ],
+            "n": 3,
+            "confidence": 0.8144,
+            "accuracy": 0.0
+          },
+          {
+            "bin": [
+              0.9,
+              1.0
+            ],
+            "n": 0,
+            "confidence": null,
+            "accuracy": null
+          }
+        ]
+      }
+    }
+  },
+  "s3_delexicalised": {
+    "delexicalised_clinical_domain": {
+      "cv_mean": 0.7856,
+      "cv_std_pop": 0.0452,
+      "folds": [
+        0.7556,
+        0.7389,
+        0.8222,
+        0.7556,
+        0.8556
+      ],
+      "validation_accuracy": 0.285
+    },
+    "delexicalised_encounter_type": {
+      "cv_mean": 0.4867,
+      "cv_std_pop": 0.0245,
+      "folds": [
+        0.4778,
+        0.5167,
+        0.5111,
+        0.45,
+        0.4778
+      ],
+      "validation_accuracy": 0.165
+    },
+    "gold_concept_ceiling_clinical_domain": {
+      "cv_mean": 0.9533,
+      "cv_std_pop": 0.0178,
+      "folds": [
+        0.9667,
+        0.9667,
+        0.9667,
+        0.9444,
+        0.9222
+      ],
+      "validation_accuracy": 0.14
+    },
+    "gold_concept_ceiling_encounter_type": {
+      "cv_mean": 0.3733,
+      "cv_std_pop": 0.0413,
+      "folds": [
+        0.3,
+        0.4111,
+        0.3556,
+        0.4,
+        0.4
+      ],
+      "validation_accuracy": 0.14
+    }
+  },
+  "headline": {
+    "kept_model": "LinearSVC",
+    "encounter_cv_mean": 0.5267,
+    "encounter_cv_std_pop": 0.0226,
+    "encounter_validation_accuracy": 0.165,
+    "kg_f1_validation_clean": 0.6915,
+    "kg_f1_validation_noisy": 0.6643,
+    "kg_f1_challenge_clean": 0.6573,
+    "demo_correct": 1,
+    "demo_total": 3
+  }
+}
