@@ -107,3 +107,9 @@ Three simulated reviewers, consolidated verdict **MAJOR REVISION** — R1 Method
 1. Original data and notebooks are under `~/workspace/kaggle-original/71-tonic-clinical-conversations/` (canonical, 41 files) and `~/workspace/kaggle-original/71-tonicai-clinical-conversations/` (duplicate, 28 files) — never modified; pre/post-run md5 identical — see `phase12_verification_log.md` and `Verification_Checklist.md` §5.
 2. Open `71-final.ipynb` and run all cells in a clean kernel (`~/workspace/venv_nb/bin/python`: Python 3.12, scikit-learn 1.9.1; ~8.6 min on the audit machine, delivered run 513.1 s). The notebook reads the original data read-only and writes only into its own run directory. The duplicate arm `71-alt-final.ipynb` runs the same way (~4.7 min, delivered run 283.9 s).
 3. The paper is generated from `working/71/final/build_paper71.py` (python-docx + WeasyPrint 70.0) from `REPORT-corrected.md` + the executed final notebooks; the DOCX/PDF in this folder are the Phase 22 outputs, not re-rendered here.
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
